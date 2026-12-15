@@ -39,7 +39,7 @@ flowchart LR
 
 - Troquei a forma de mudar de área e piorou: Oportunidades foi de 202 para 287 ms. Ficou desligado.
 - Carreguei os dados da entrada pelo servidor. Economizou de 5 a 8 idas, mas a tela não abriu antes, porque o gargalo era montar a página.
-- Desfiz uma otimização que parecia ter piorado 0,73 s. Depois vi que a métrica contava texto de áreas escondidas. Corrigi a medição e a mudança voltou.
+- Desfiz uma otimização que parecia ter piorado 0,73 s. Depois vi que a métrica punia a versão nova por mostrar mais informação mais cedo. Corrigi a medição e a mudança voltou ([detalhes](https://github.com/iTristaoo/debugging-notes#4-a-otimização-parecia-ter-piorado)).
 
 ## Como medi
 
